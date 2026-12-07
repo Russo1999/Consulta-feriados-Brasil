@@ -1,16 +1,117 @@
-# React + Vite
+# 🇧🇷 Feriados Brasil
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web desenvolvida em React para consulta de feriados nacionais brasileiros por ano. Utiliza a BrasilAPI para buscar informações atualizadas e apresentar os resultados de forma organizada e intuitiva.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Página inicial com apresentação do sistema.
+- Consulta de feriados por ano.
+- Validação do ano informado.
+- Integração com a BrasilAPI.
+- Exibição da quantidade de feriados encontrados.
+- Listagem dos feriados em tabela.
+- Apresentação da data, nome, tipo e dia da semana.
+- Tratamento de erros durante as consultas.
+- Opção para realizar novas consultas.
 
-## React Compiler
+## 🛠️ Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React:** desenvolvimento da interface.
+- **JavaScript:** lógica da aplicação.
+- **React Router DOM:** gerenciamento das rotas e navegação entre páginas.
+- **Vite:** ferramenta de desenvolvimento e build.
+- **CSS:** estilização da aplicação.
+- **BrasilAPI:** fornecimento dos dados dos feriados nacionais.
 
-## Expanding the ESLint configuration
+## 🔗 API utilizada
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Os dados são obtidos por meio da BrasilAPI:
+
+https://brasilapi.com.br/docs#tag/Feriados-Nacionais
+
+Endpoint utilizado:
+
+```text
+https://brasilapi.com.br/api/feriados/v1/{ano}
+```
+
+## 💻 Como executar o projeto
+
+### Pré-requisitos
+
+- Node.js instalado.
+- NPM instalado.
+- Git (opcional).
+
+### 1. Clone o repositório
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+### 2. Acesse a pasta do projeto
+
+```bash
+cd feriados-brasil
+```
+
+### 3. Instale as dependências
+
+```bash
+npm install
+```
+
+### 4. Execute a aplicação
+
+```bash
+npm run dev
+```
+
+Acesse o endereço disponibilizado pelo Vite no terminal, geralmente:
+
+```text
+http://localhost:5173
+```
+
+## 📂 Estrutura do projeto
+
+```text
+feriados-brasil/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Consulta.jsx
+│   │   └── Resultados.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🧭 Navegação
+
+A aplicação utiliza React Router DOM para organizar as páginas:
+
+| Rota | Página |
+|---|---|
+| `/` | Página inicial |
+| `/feriados` | Consulta de ano |
+| `/feriados/:ano` | Resultados da consulta |
+
+## 🎯 Objetivo do projeto
+
+Projeto desenvolvido com finalidade acadêmica e prática, visando aprofundar conhecimentos em React, componentes, gerenciamento de estados, navegação entre páginas, consumo de APIs e tratamento de dados assíncronos.
+
+---
+
+**Feriados Brasil 🇧🇷**
